@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" width="120" alt="maple logo">
+</p>
+
 <h1 align="center">maple</h1>
 
 <p align="center">
