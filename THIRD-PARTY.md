@@ -5,7 +5,7 @@ This file lists what it contains that is not its own.
 
 ## Fluent UI System Icons
 
-The icon (`docs/icon.png`, `docs/icon.svg`) uses the `leaf_three` glyph from Microsoft's [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons), under the MIT licence.
+The icon (`docs/icon.svg`) uses the `leaf_three` glyph from Microsoft's [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons), under the MIT licence.
 
 The icon is not in the public domain: the MIT licence below still applies to it.
 
