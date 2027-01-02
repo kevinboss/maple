@@ -1,12 +1,12 @@
 {
-    "version": "3.0.5",
+    "version": "3.0.6",
     "description": "port",
     "homepage": "https://github.com/kevinboss/port",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kevinboss/port/releases/download/v3.0.5/port-v3.0.5-win-x64.zip",
-            "hash": "5ea14a5a72d67864af74b73a961f02d875c988fd1454e1222b4a54b384b85d1c"
+            "url": "https://github.com/kevinboss/port/releases/download/v3.0.6/port-v3.0.6-win-x64.zip",
+            "hash": "d89d9712f396e1a6885957a6103d5591b8a3d37cc86cbc8fac2b0b32c765fc34"
         }
     },
     "bin": "port.exe",
